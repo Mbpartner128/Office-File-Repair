@@ -1,0 +1,48 @@
+appId: com.officefilerepair.app
+productName: Office File Repair
+copyright: Copyright © 2026 Office File Repair
+directories:
+  buildResources: build
+  output: release/${version}
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!test/*'
+  - '!docs/*'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+  - '!vitest.config.{js,ts,mjs,cjs}'
+  - '!tsconfig*.json'
+  - '!**/*.map'
+asarUnpack:
+  - resources/**
+# Windows is the primary, released target.
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    # Portable target is mandatory: many corporate users lack admin rights (Phase 8).
+    - target: portable
+      arch:
+        - x64
+  # Code signing is configured but optional so builds pass without a certificate.
+  # signtoolOptions are supplied via env/CI when a certificate is available.
+  artifactName: ${productName}-${version}-win-x64-${target}.${ext}
+portable:
+  artifactName: ${productName}-${version}-win-x64-portable.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  installerLanguages:
+    - en_US
+    - ja_JP
+# macOS targets are kept build-able for cross-platform CI, but are NOT released.
+mac:
+  category: public.app-category.productivity
+  target:
+    - target: dmg
+      arch:
+        - arm64
+        - x64
+  artifactName: ${productName}-${version}-mac-${arch}.${ext}

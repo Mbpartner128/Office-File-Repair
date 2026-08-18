@@ -1,0 +1,99 @@
+{
+  "app": {
+    "name": "Office File Repair",
+    "tagline": "開かないExcel・Word・PowerPointを、可能な限り元の状態へ。"
+  },
+  "nav": {
+    "home": "ホーム",
+    "repair": "ファイル修復",
+    "history": "履歴",
+    "settings": "設定",
+    "license": "ライセンス"
+  },
+  "home": {
+    "heading": "壊れたOfficeファイルを修復",
+    "dropTitle": "壊れたOfficeファイルをここへドロップ",
+    "dropHint": "または",
+    "selectButton": "ファイルを選択",
+    "supported": "対応形式",
+    "localNote": "ファイルはお使いのPC内で処理されます。クラウドへのアップロードは不要です。"
+  },
+  "formats": {
+    "excel": "Excel",
+    "word": "Word",
+    "powerpoint": "PowerPoint"
+  },
+  "list": {
+    "title": "ファイル一覧",
+    "status": "状態",
+    "empty": "ファイルがありません",
+    "addMore": "ファイルを追加",
+    "clear": "すべて削除"
+  },
+  "status": {
+    "healthy": "重大な破損は検出されませんでした",
+    "fullyRepairable": "完全修復可能",
+    "repairable": "修復可能",
+    "partiallyRecoverable": "一部救出可能",
+    "unrepairable": "修復困難",
+    "diagnosing": "解析中",
+    "error": "エラー"
+  },
+  "health": {
+    "ok": "正常",
+    "partial": "一部破損",
+    "damaged": "破損",
+    "missing": "欠損"
+  },
+  "detail": {
+    "title": "診断結果",
+    "selectPrompt": "左の一覧からファイルを選択してください。",
+    "showDetails": "詳細診断を表示",
+    "hideDetails": "詳細診断を隠す",
+    "part": "パーツ",
+    "category": "種類",
+    "warnings": "警告",
+    "container": "コンテナ",
+    "recovered": "救出",
+    "diagnosingNote": "ファイルを解析しています…"
+  },
+  "preview": {
+    "title": "プレビュー",
+    "sheet": "シート",
+    "rows": "行",
+    "cols": "列",
+    "sample": "サンプル",
+    "opening": "冒頭",
+    "pages": "ページ",
+    "images": "画像",
+    "slides": "スライド",
+    "none": "このファイルのプレビューはありません"
+  },
+  "gate": {
+    "title": "修復して保存",
+    "message": "実際の修復・保存には製品版のライセンスが必要です。",
+    "freeNote": "無料版では診断とプレビューまでご利用いただけます。"
+  },
+  "settings": {
+    "title": "設定",
+    "language": "表示言語",
+    "langJa": "日本語",
+    "langEn": "English"
+  },
+  "license": {
+    "title": "ライセンス",
+    "edition": "エディション",
+    "free": "Office File Repair Free",
+    "freeDesc": "診断・破損箇所の確認・プレビューまで無料でご利用いただけます。",
+    "proComing": "ライセンス認証（Pro版）は今後のバージョンで対応します。"
+  },
+  "history": {
+    "title": "修復履歴",
+    "empty": "履歴はまだありません"
+  },
+  "common": {
+    "remove": "削除",
+    "file": "ファイル",
+    "size": "サイズ"
+  }
+}

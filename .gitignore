@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# build output
+out/
+dist/
+dist-types/
+release/
+
+# test artifacts / generated fixtures
+tests/fixtures/generated/
+coverage/
+
+# secrets — the Ed25519 license *private* key must never be committed (Phase 8)
+*.private.pem
+keys/private/
+.env
+.env.*
+
+# local agent session logs
+.claude/sessions/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

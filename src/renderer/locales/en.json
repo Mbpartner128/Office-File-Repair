@@ -1,0 +1,99 @@
+{
+  "app": {
+    "name": "Office File Repair",
+    "tagline": "Bring unopenable Excel, Word and PowerPoint files back — as much as possible."
+  },
+  "nav": {
+    "home": "Home",
+    "repair": "Repair",
+    "history": "History",
+    "settings": "Settings",
+    "license": "License"
+  },
+  "home": {
+    "heading": "Repair damaged Office files",
+    "dropTitle": "Drop damaged Office files here",
+    "dropHint": "or",
+    "selectButton": "Select Files",
+    "supported": "Supported formats",
+    "localNote": "Your files are processed locally on your PC. No cloud upload required."
+  },
+  "formats": {
+    "excel": "Excel",
+    "word": "Word",
+    "powerpoint": "PowerPoint"
+  },
+  "list": {
+    "title": "Files",
+    "status": "Status",
+    "empty": "No files yet",
+    "addMore": "Add files",
+    "clear": "Clear all"
+  },
+  "status": {
+    "healthy": "No significant corruption detected",
+    "fullyRepairable": "Fully repairable",
+    "repairable": "Repairable",
+    "partiallyRecoverable": "Partially recoverable",
+    "unrepairable": "Hard to repair",
+    "diagnosing": "Analyzing",
+    "error": "Error"
+  },
+  "health": {
+    "ok": "OK",
+    "partial": "Partial",
+    "damaged": "Damaged",
+    "missing": "Missing"
+  },
+  "detail": {
+    "title": "Diagnosis",
+    "selectPrompt": "Select a file from the list on the left.",
+    "showDetails": "Show detailed diagnosis",
+    "hideDetails": "Hide detailed diagnosis",
+    "part": "Part",
+    "category": "Type",
+    "warnings": "Warnings",
+    "container": "Container",
+    "recovered": "recovered",
+    "diagnosingNote": "Analyzing the file…"
+  },
+  "preview": {
+    "title": "Preview",
+    "sheet": "Sheet",
+    "rows": "rows",
+    "cols": "cols",
+    "sample": "Sample",
+    "opening": "Opening",
+    "pages": "pages",
+    "images": "images",
+    "slides": "slides",
+    "none": "No preview available for this file"
+  },
+  "gate": {
+    "title": "Repair & Save",
+    "message": "A Pro license is required to actually repair and save files.",
+    "freeNote": "The free version lets you diagnose and preview files."
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Display language",
+    "langJa": "日本語",
+    "langEn": "English"
+  },
+  "license": {
+    "title": "License",
+    "edition": "Edition",
+    "free": "Office File Repair Free",
+    "freeDesc": "Diagnosis, damage inspection and preview are free.",
+    "proComing": "License activation (Pro) is coming in a future version."
+  },
+  "history": {
+    "title": "Repair history",
+    "empty": "No history yet"
+  },
+  "common": {
+    "remove": "Remove",
+    "file": "File",
+    "size": "Size"
+  }
+}

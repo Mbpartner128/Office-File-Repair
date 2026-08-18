@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "forceConsistentCasingInFileNames": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": false,
+    "skipLibCheck": true,
+    "outDir": "dist-types/node",
+    "baseUrl": ".",
+    "paths": {
+      "@core/*": ["src/core/*"],
+      "@engines/*": ["src/engines/*"],
+      "@validation/*": ["src/validation/*"],
+      "@licensing/*": ["src/licensing/*"],
+      "@shared/*": ["src/shared/*"]
+    }
+  },
+  "include": [
+    "src/main/**/*",
+    "src/preload/**/*",
+    "src/worker/**/*",
+    "src/core/**/*",
+    "src/engines/**/*",
+    "src/validation/**/*",
+    "src/licensing/**/*",
+    "src/shared/**/*",
+    "tests/**/*",
+    "tools/**/*",
+    "electron.vite.config.ts",
+    "vitest.config.ts"
+  ]
+}
